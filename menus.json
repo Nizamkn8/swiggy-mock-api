@@ -1,0 +1,121 @@
+{
+  "234875": [
+    {
+      "item_id": "m1",
+      "name": "Chicken Biryani",
+      "price": 180,
+      "description": "Aromatic basmati rice cooked with tender chicken and spices",
+      "imageId": "biryani_img"
+    },
+    {
+      "item_id": "m2",
+      "name": "Paneer Butter Masala",
+      "price": 150,
+      "description": "Paneer cubes in rich tomato and cream gravy",
+      "imageId": "paneer_img"
+    },
+    {
+      "item_id": "m3",
+      "name": "Tandoori Roti",
+      "price": 20,
+      "description": "Traditional clay oven-baked bread",
+      "imageId": "roti_img"
+    }
+  ],
+  "151515": [
+    {
+      "item_id": "m1",
+      "name": "Veg Thali",
+      "price": 120,
+      "description": "Full veg meal with chapati, rice, dal, and curry",
+      "imageId": "veg_thali_img"
+    },
+    {
+      "item_id": "m2",
+      "name": "Masala Chai",
+      "price": 20,
+      "description": "Indian spiced milk tea",
+      "imageId": "chai_img"
+    }
+  ],
+  "151648": [
+    {
+      "item_id": "m1",
+      "name": "Veg Momos (Steamed)",
+      "price": 60,
+      "description": "Soft dumplings stuffed with mixed vegetables",
+      "imageId": "momos_img"
+    },
+    {
+      "item_id": "m2",
+      "name": "Veg Hakka Noodles",
+      "price": 90,
+      "description": "Stir-fried noodles with vegetables and sauces",
+      "imageId": "noodles_img"
+    }
+  ],
+  "184424": [
+    {
+      "item_id": "m1",
+      "name": "South Indian Meal",
+      "price": 150,
+      "description": "Idli, dosa, sambhar, chutney, and vada",
+      "imageId": "south_meal_img"
+    },
+    {
+      "item_id": "m2",
+      "name": "Gulab Jamun",
+      "price": 50,
+      "description": "Soft fried milk balls in sugar syrup",
+      "imageId": "gulab_img"
+    }
+  ],
+  "658210": [
+    {
+      "item_id": "m1",
+      "name": "Cheese Masala Dosa",
+      "price": 120,
+      "description": "Crispy dosa with cheese and spicy potato filling",
+      "imageId": "cheese_dosa_img"
+    },
+    {
+      "item_id": "m2",
+      "name": "Chocolate Milkshake",
+      "price": 80,
+      "description": "Creamy chocolate milkshake topped with ice cream",
+      "imageId": "shake_img"
+    }
+  ],
+  "150591": [
+    {
+      "item_id": "m1",
+      "name": "Veg Salad",
+      "price": 70,
+      "description": "Fresh garden salad with dressing",
+      "imageId": "salad_img"
+    },
+    {
+      "item_id": "m2",
+      "name": "Rava Dosa",
+      "price": 80,
+      "description": "Crispy semolina dosa served with sambhar and chutney",
+      "imageId": "rava_dosa_img"
+    }
+  ],
+  "385824": [
+    {
+      "item_id": "m1",
+      "name": "Belgian Chocolate Waffle",
+      "price": 150,
+      "description": "Crispy waffle topped with Belgian chocolate sauce",
+      "imageId": "waffle_img"
+    },
+    {
+      "item_id": "m2",
+      "name": "Strawberry Shake",
+      "price": 100,
+      "description": "Refreshing strawberry-flavored milkshake",
+      "imageId": "strawberry_img"
+    }
+  ]
+}
